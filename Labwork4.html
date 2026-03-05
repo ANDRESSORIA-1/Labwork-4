@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Admission Form</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.container{
+    width: 400px;
+    margin: 80px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input, select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    background: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #005fa3;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Admission Form</h2>
+
+<form action="emailcreator.php" method="POST">
+
+<label>First Name</label>
+<input type="text" name="firstname" required>
+
+<label>Last Name</label>
+<input type="text" name="lastname" required>
+
+<label>Date of Birth</label>
+<input type="date" name="dob" required>
+
+<label>Department</label>
+<select name="department" required>
+<option value="">Select Department</option>
+<option value="cs">Computer Science</option>
+<option value="it">Information Technology</option>
+<option value="ee">Electrical Engineering</option>
+<option value="me">Mechanical Engineering</option>
+</select>
+
+<button type="submit">Generate Student Email</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
